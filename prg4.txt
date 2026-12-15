@@ -1,0 +1,13 @@
+import java.util.*;
+class Demo{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        float pi=3.144f;
+        float area=pi*a*a;
+        System.out.println("Area: "+area);
+        
+        
+        
+    }
+}
